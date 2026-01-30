@@ -15,6 +15,7 @@
   border-radius: 50%;
   background: linear-gradient(299.88deg, #450900 -11.11%, #AB1601 107.98%);
   box-shadow: 0px 0px 79px 0px #FF0000;
+  animation: mover 1.5s ease-in-out infinite alternate;
 }
 
 .elipse-1 {
@@ -30,6 +31,12 @@
   top: 90px;
   right: 250px;
 }
+
+@keyframes mover {
+  from {transform: translateY(0);}
+  to {transform: translateY(10%);}
+}
+
 
 .user-login-card {
   width: 720px;
