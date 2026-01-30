@@ -1,0 +1,59 @@
+.box {
+  background: linear-gradient(286.26deg, #2C3137 8.78%, #17191D 93.45%);
+  width: 100%;
+  height: 100vh;
+  margin: auto;
+}
+
+.red-moon {
+  transform: rotate(30deg);
+  opacity: 1;
+}
+
+.elipse {
+  opacity: 1;
+  border-radius: 50%;
+  background: linear-gradient(299.88deg, #450900 -11.11%, #AB1601 107.98%);
+  box-shadow: 0px 0px 79px 0px #FF0000;
+}
+
+.elipse-1 {
+  width: 391px;
+  height: 391px;
+  top: -153px;
+  left: 140px;
+}
+
+.elipse-2 {
+  width: 291px;
+  height: 291px;
+  top: 90px;
+  right: 250px;
+}
+
+.user-login-card {
+  width: 720px;
+  height: 480px;
+  opacity: 1;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 30px;
+}
+
+.internal-card {
+  width: 100%;
+  height: 100%;
+  max-width: 480px;
+  margin: auto;
+}
+
+.user-login-text {
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  color: var(--text-first);
+}
+
+.gap-2rem {
+  gap: 2rem;
+}

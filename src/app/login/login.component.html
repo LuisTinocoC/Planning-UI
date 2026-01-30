@@ -1,0 +1,73 @@
+<div class="box position-relative">
+  <div class="position-absolute elipse elipse-1">
+    <img
+      class="red-moon"
+      src="img/red_moon.png"
+      alt="red moon"
+      width="395"
+      height="395"
+    />
+  </div>
+
+  <div class="position-absolute elipse elipse-2">
+    <img
+      class="red-moon"
+      src="img/red_moon.png"
+      alt="red moon"
+      width="295"
+      height="295"
+    />
+  </div>
+
+  <div class="position-absolute user-login-card glass-card">
+    <form
+      [formGroup]="loginForm"
+      class="d-grid align-content-center gap-2rem internal-card"
+    >
+      <h2 class="user-login-text fst-italic text-center font-title-2">
+        User Login
+      </h2>
+
+      <div>
+        <app-log-input
+          [svgUrl]="'svg/user-rounded-2.svg'"
+          [placeholder]="'Type your username'"
+          [isPassword]="false"
+          [control]="loginForm.controls.username"
+        ></app-log-input>
+
+        @if (showErrors() && loginForm.controls.username.errors) {
+          <small class="text-danger">Por favor, rellene el usuario.</small>
+        }
+      </div>
+
+      <div>
+        <app-log-input
+          [svgUrl]="'svg/padlock-1.svg'"
+          [placeholder]="'Type your password'"
+          [isPassword]="true"
+          [control]="loginForm.controls.password"
+        >
+        </app-log-input>
+        @if (showErrors() && loginForm.controls.password.errors) {
+          <small class="text-danger">Por favor, rellene la password.</small>
+        }
+        <p class="user-login-text text-end mt-3 mb-1 font-medium">
+          Forgot your password?
+        </p>
+      </div>
+
+      <div>
+        <app-button
+          class="d-flex justify-content-center"
+          [text]="'SIGN IN'"
+          (onClick)="verifyUser()"
+        >
+        </app-button>
+        <p class="user-login-text mt-3 mb-0 font-medium">
+          Don't have an acount yet? <a href="">sign up</a>
+        </p>
+      </div>
+    </form>
+  </div>
+</div>

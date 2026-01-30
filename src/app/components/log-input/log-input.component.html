@@ -1,0 +1,25 @@
+<div class="d-flex align-items-center position-relative box">
+  <img
+    class="position-absolute pointer-none left-zero"
+    [src]="svgUrl()"
+    alt="user rounded"
+    width="24px"
+    height="24px"
+  />
+  <input
+    class="input-log"
+    [type]="type"
+    [placeholder]="placeholder()"
+    [formControl]="control()"
+  />
+  @if (isPassword()) {
+    <img
+      class="position-absolute right-zero"
+      (click)="changeVisibility()"
+      [src]="isVisible ? 'svg/eye-slash-1.svg' : 'svg/eye-1.svg'"
+      [alt]="isVisible ? 'eye slash' : 'eye'"
+      width="20px"
+      height="20px"
+    />
+  }
+</div>

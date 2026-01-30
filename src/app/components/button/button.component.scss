@@ -1,0 +1,15 @@
+.btn-custom {
+  --bs-btn-font-family: "Roboto", san-serif;
+  --bs-btn-font-size: 16px;
+  --bs-btn-font-weight: 700;
+  --bs-btn-color: var(--accent-third);
+  --bs-btn-hover-color: var(--accent-third);
+  --bs-btn-active-color: var(--accent-third);
+  --bs-btn-bg: var(--accent-second);
+  --bs-btn-hover-bg: color-mix(in srgb, var(--accent-second) 95%, var(--accent-first) 5%);
+  --bs-btn-active-bg: color-mix(in srgb, var(--accent-second) 90%, var(--accent-first) 10%);
+  --bs-btn-border-color: var(--accent-second);
+  --bs-btn-hover-border-color: var(--accent-second);
+  --bs-btn-active-border-color: var(--accent-second);
+  --bs-btn-border-radius: 10px;
+}
