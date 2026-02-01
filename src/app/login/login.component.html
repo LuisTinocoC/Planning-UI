@@ -30,7 +30,7 @@
 
       <div>
         <app-log-input
-          [svgUrl]="'svg/user-rounded-2.svg'"
+          [svgUrl]="'svg/user-rounded-1.svg'"
           [placeholder]="'Type your username'"
           [isPassword]="false"
           [control]="loginForm.controls.username"
@@ -65,7 +65,7 @@
         >
         </app-button>
         <p class="user-login-text mt-3 mb-0 font-medium">
-          Don't have an acount yet? <a href="">sign up</a>
+          Don't have an acount yet? <a routerLink="/sign-up">sign up</a>
         </p>
       </div>
     </form>

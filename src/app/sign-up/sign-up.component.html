@@ -1,0 +1,92 @@
+<div class="box position-relative">
+  <div class="position-absolute elipse elipse-1">
+    <img
+      class="red-moon"
+      src="img/red_moon.png"
+      alt="red moon"
+      width="395"
+      height="395"
+    />
+  </div>
+
+  <div class="position-absolute elipse elipse-2">
+    <img
+      class="red-moon"
+      src="img/red_moon.png"
+      alt="red moon"
+      width="295"
+      height="295"
+    />
+  </div>
+
+  <div class="position-absolute user-login-card glass-card">
+    <form
+      [formGroup]="signUpForm"
+      class="d-grid align-content-center gap-2rem internal-card"
+    >
+      <h2 class="user-login-text fst-italic text-center font-title-2">
+        User Sign up
+      </h2>
+
+      <div>
+        <app-log-input
+          [svgUrl]="'svg/user-rounded-1.svg'"
+          [placeholder]="'Type your username'"
+          [isPassword]="false"
+          [control]="signUpForm.controls.username"
+        ></app-log-input>
+
+        @if (showErrors() && signUpForm.controls.username.errors) {
+          <small class="text-danger">Por favor, rellene el usuario.</small>
+        }
+      </div>
+
+      <div>
+        <app-log-input
+          [svgUrl]="'svg/padlock-1.svg'"
+          [placeholder]="'Type your password'"
+          [isPassword]="true"
+          [control]="signUpForm.controls.password"
+        >
+        </app-log-input>
+        @if (showErrors() && signUpForm.controls.password.errors) {
+          <small class="text-danger">Por favor, rellene la password.</small>
+        }
+      </div>
+
+      <div>
+        <app-log-input
+          [svgUrl]="'svg/padlock-1.svg'"
+          [placeholder]="'Type again your password'"
+          [isPassword]="true"
+          [control]="signUpForm.controls.repeatPassword"
+        >
+        </app-log-input>
+        @if (showErrors()) {
+          <small class="text-danger">{{ passwordAlertText }}</small>
+        }
+      </div>
+
+      <div>
+        <app-button
+          class="d-flex justify-content-center"
+          [text]="'SIGN UP'"
+          (onClick)="verifyUser()"
+        >
+        </app-button>
+        <p class="user-login-text mt-3 mb-0 font-medium text-end move-right">
+          By sing up you accept the terms and conditions
+          <img
+            src="svg/information-1.svg"
+            alt="information"
+            width="16px"
+            height="16px"
+          />
+        </p>
+      </div>
+    </form>
+    <p class="user-login-text font-medium text-center">
+      Already have an account? <a routerLink="/login">sign in</a>
+    </p>
+  </div>
+</div>

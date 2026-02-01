@@ -2,13 +2,15 @@ import { Component, signal } from '@angular/core';
 import { LogInputComponent } from '../components/log-input/log-input.component';
 import { ButtonComponent } from '../components/button/button.component';
 import { FormControl, FormGroup, ReactiveFormsModule, Validators } from '@angular/forms';
+import { RouterLink } from "@angular/router";
 
 @Component({
   selector: 'app-login',
   imports: [
     ReactiveFormsModule,
     LogInputComponent,
-    ButtonComponent
+    ButtonComponent,
+    RouterLink
 ],
   templateUrl: './login.component.html',
   styleUrl: './login.component.scss'
